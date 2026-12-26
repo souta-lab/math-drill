@@ -1,6 +1,6 @@
 # Math Drill
 
-Math drill app for elementary arithmetic — Flutter / Dart. Covers addition, subtraction, multiplication, and division with SQLite persistence, stats, and charts.
+Math drill app for elementary arithmetic (Flutter / Dart). Covers addition, subtraction, multiplication, and division with SQLite persistence, stats, and charts.
 
 App ID: `app.soutalab.mathdrill`.
 
